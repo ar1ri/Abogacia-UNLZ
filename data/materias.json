@@ -20,100 +20,101 @@
   },
   { "cod": 10, "nombre": "Sociología", "correlativas": [], "año": 2 },
   { "cod": 11, "nombre": "Derechos Humanos", "correlativas": [1, 4, 5, 6], "año": 2 },
-  { "cod": 12, "nombre": "Economía Política", "correlativas": [], "año": 3 },
-  { "cod": 13, "nombre": "Derecho de las Obligaciones", "correlativas": [8], "año": 3 },
-  { "cod": 14, "nombre": "Metodología de la Investigación", "correlativas": [10], "año": 3 },
+  { "cod": 12, "nombre": "Economía Política", "correlativas": [], "año": 2 },
+  { "cod": 13, "nombre": "Derecho de las Obligaciones", "correlativas": [8], "año": 2 },
+  { "cod": 14, "nombre": "Metodología de la Investigación", "correlativas": [10], "año": 2 },
   {
     "cod": 15,
     "nombre": "Derecho Público Provincial y Municipal",
     "correlativas": [7],
-    "año": 4
+    "año": 3
   },
-  { "cod": 16, "nombre": "Derecho de los Contratos", "correlativas": [13], "año": 4 },
-  { "cod": 17, "nombre": "Derecho Penal Parte Especial", "correlativas": [9], "año": 4 },
+  { "cod": 16, "nombre": "Derecho de los Contratos", "correlativas": [13], "año": 3 },
+  { "cod": 17, "nombre": "Derecho Penal Parte Especial", "correlativas": [9], "año": 3 },
   {
     "cod": 18,
     "nombre": "Taller de Doctrina y Jurisprudencia",
     "correlativas": [14],
-    "año": 0
+    "año": 3
   },
   {
     "cod": 19,
     "nombre": "Derecho Internacional Público y de la Integración",
     "correlativas": [11],
-    "año": 0
+    "año": 3
   },
-  { "cod": 20, "nombre": "Derecho Procesal Civil y Comercial", "correlativas": [8], "año": 0 },
-  { "cod": 21, "nombre": "Criminología", "correlativas": [10, 17], "año": 0 },
+  { "cod": 20, "nombre": "Derecho Procesal Civil y Comercial", "correlativas": [8], "año": 3 },
+  { "cod": 21, "nombre": "Criminología", "correlativas": [10, 17], "año": 3 },
   {
     "cod": 22,
     "nombre": "Derecho Procesal Penal y Correccional",
     "correlativas": [17],
-    "año": 0
+    "año": 3
   },
   {
     "cod": 23,
     "nombre": "Derecho del Consumidor y de la Empresa",
     "correlativas": [13],
-    "año": 0
+    "año": 4
   },
-  { "cod": 24, "nombre": "Filosofía del Derecho", "correlativas": [1, 10], "año": 0 },
+  { "cod": 24, "nombre": "Filosofía del Derecho", "correlativas": [1, 10], "año": 4 },
   {
     "cod": 25,
     "nombre": "Instituciones de Derecho Administrativo",
     "correlativas": [15, 16],
-    "año": 0
+    "año": 4
   },
   {
     "cod": 26,
     "nombre": "Práctica Profesional I",
     "correlativas": [13, 18, 20, 22],
-    "año": 0
+    "año": 4
   },
-  { "cod": 27, "nombre": "Derecho de Familia", "correlativas": [13, 20], "año": 0 },
+  { "cod": 27, "nombre": "Derecho de Familia", "correlativas": [13, 20], "año": 4 },
   {
     "cod": 28,
     "nombre": "Derechos Reales, Intelectuales y Registral",
     "correlativas": [16],
-    "año": 0
+    "año": 4
   },
-  { "cod": 29, "nombre": "Derecho del Trabajo", "correlativas": [16, 20], "año": 0 },
-  { "cod": 30, "nombre": "Derecho del Transporte", "correlativas": [16], "año": 0 },
-  { "cod": 31, "nombre": "Personas Jurídicas Privadas", "correlativas": [23], "año": 0 },
+  { "cod": 29, "nombre": "Derecho del Trabajo", "correlativas": [16, 20], "año": 4 },
+  { "cod": 30, "nombre": "Derecho del Transporte", "correlativas": [16], "año": 4 },
+  { "cod": 31, "nombre": "Personas Jurídicas Privadas", "correlativas": [23], "año": 5 },
   {
     "cod": 32,
     "nombre": "Finanzas Públicas y Derecho Tributario",
     "correlativas": [17, 20, 25],
-    "año": 0
+    "año": 5
   },
-  { "cod": 33, "nombre": "Derecho Procesal Administrativo", "correlativas": [25], "año": 0 },
-  { "cod": 34, "nombre": "Práctica Profesional II", "correlativas": [26, 27], "año": 0 },
-  { "cod": 35, "nombre": "Derecho de la Seguridad Social", "correlativas": [29], "año": 0 },
-  { "cod": 36, "nombre": "Derecho de las Sucesiones", "correlativas": [28], "año": 0 },
+  { "cod": 33, "nombre": "Derecho Procesal Administrativo", "correlativas": [25], "año": 5 },
+  { "cod": 34, "nombre": "Práctica Profesional II", "correlativas": [26, 27], "año": 5 },
+  { "cod": 35, "nombre": "Derecho de la Seguridad Social", "correlativas": [29], "año": 5 },
+  { "cod": 36, "nombre": "Derecho de las Sucesiones", "correlativas": [28], "año": 5 },
   {
     "cod": 37,
     "nombre": "Concursos, Quiebras y Títulos Circulatorios",
     "correlativas": [31],
-    "año": 0
+    "año": 5
   },
   {
     "cod": 38,
     "nombre": "Seminario de Ética y Formación Profesional",
     "correlativas": [34],
-    "año": 0
+    "año": 5
   },
   {
     "cod": 39,
     "nombre": "Derecho Ambiental y de los Recursos Naturales",
     "correlativas": [28],
-    "año": 0
+    "año": 6
   },
-  { "cod": 40, "nombre": "Derecho Internacional Privado", "correlativas": [36, 37], "año": 0 },
+  { "cod": 40, "nombre": "Derecho Internacional Privado", "correlativas": [36, 37], "año": 6 },
   {
     "cod": 41,
     "nombre": "Seminario de Problemáticas Jurídicas Contemporáneas",
     "correlativas": [14, 17, 27],
-    "año": 0
+    "año": 6
   },
-  { "cod": 42, "nombre": "Práctica Profesional III", "correlativas": [29, 34], "año": 0 }
+  { "cod": 42, "nombre": "Práctica Profesional III", "correlativas": [29, 34], "año": 6 }
 ]
+
